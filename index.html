@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Profissões do Futuro</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" integrity="sha384-tViUnnbYAV00FLIhhi3v/dWt3Jxw4gZQcNoSCxCIFNJVCx7/D55/wXsrNIRANwdD" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./css/bootstrap.css">
+    <link rel="stylesheet" href="./css/style.css">
+  </head>
+  <body>
+    
+    <main>
+        <div class="pagina-profissoes container-fluid p-3">
+            <h1 class="bg-primary rounded-2 text-light fw-light p-3">Profissões do Futuro</h1>
+            <form id="form-profissao" name="form-profissao" method="get" action>
+                <div class="row">
+                    <section class="my-5 col-md-6">
+                        <label for="profissao" class="form-label text-light">Selecione a profissão</label>
+                        <select name="profissao" id="profissao" class="form-select">
+                            <option value="0" disabled selected>Selecione...</option>
+                            <option value="25">Engenheiro de Ética em IA</option>
+                            <option value="20">Designer de Experiências Imersivas</option>
+                            <option value="30">Terapeuta Digital</option>
+                            <option value="25">Consultor de Transição Verde</option>
+                            <option value="20">Especialista em Requalificação Profissional</option>
+                            <option value="15">Curador de Dados e Conteúdo de IA</option>
+                            <option value="20">Analista de Carbono e Sustentabilidade</option>
+                            <option value="15">Arquiteto de Ambientes Virtuais</option>
+                            <option value="25">Engenheiro de Biotecnologia Verde</option>
+                            <option value="40">Especialista em Cibersegurança Quântica</option>
+                        </select>
+                    </section>
+                    <section class="my-5 col-md-6">
+                        <label for="impacto" class="form-label text-light">Impacto social</label>
+                        <input type="text" id="impacto" name="impacto" class="form-control" minlength="1" maxlength="100" required>
+                    </section>
+                    <section class="my-5 col-md-6">
+                        <label for="automacao" class="form-label text-light">Nível de automação</label>
+                        <input type="text" id="automacao" name="automacao" class="form-control" minlength="1" maxlength="100" required>
+                    </section>
+                    <section class="my-5 col-md-6">
+                        <label for="demanda" class="form-label text-light">Demanda estimada</label>
+                        <input type="text" id="demanda" name="demanda" class="form-control" minlength="1" maxlength="100" required>
+                    </section>
+                    <section class="d-flex justify-content-end">
+                        <button type="submit" class="btn btn-primary ">Cadastrar profissão</button>
+                    </section>
+                </div>
+            </form>
+            <div class="table-responsive">
+                <table class="table text-center my-5">
+                    <thead class="table-primary">
+                        <tr>
+                            <th>Profissão</th>
+                            <th>Impacto Social</th>
+                            <th>Nível de Automação</th>
+                            <th>Demanda Estimada</th>
+                            <th>Relevância</th>
+                        </tr>
+                    </thead>
+                    <tbody id="resumoProfissoes"></tbody>
+                </table>
+            </div>
+        </div>
+        <div class="pagina-cards container p-3">
+            <h4 class="bg-primary rounded-2 text-light fw-light p-3 mb-3">Profissionais</h4>
+            <section class="my-2 d-flex justify-content-center align-items-center">
+                <div class="card my-2 d-flex justify-content-center align-items-center w-30 p-3">
+                    <img src="./images/image-1.png" class="card-img-top mt-2 w-80" alt="Foto da desenvolvedora de Front-End Ana Lima">
+                    <div class="card-body">
+                        <div class="card-bio">
+                            <p>Ana Lima</p>
+                            <p>Front-End</p>
+                            <p>ADS</p>
+                            <p>Web</p>
+                            <p>São Paulo</p>
+                            <p>Desenvolvedora Web</p>
+                            <div class="icone d-flex">
+                                <i class="bi bi-linkedin mx-2"></i>
+                                <i class="bi bi-envelope-fill mx-2"></i>
+                            </div>
+                            <p>R$80,00/h</p>
+                        </div>
+                        <div class="d-flex justify-content-center align-items-center">
+                            <a href="#" class="btn btn-primary w-100">Contato</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>

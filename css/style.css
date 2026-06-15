@@ -1,0 +1,34 @@
+:root {
+    --bg-dark-blue: #053345;
+    --bg-light-blue: #cfe2ff;
+}
+
+main {
+    background-color: var(--bg-dark-blue);
+}
+
+.pagina-profissoes {
+    min-height: 100dvh;
+}
+
+.pagina-cards {
+    min-height: 100dvh;
+}
+
+.card {
+    background-color: var(--bg-light-blue);
+}
+
+.card-bio {
+    margin-top: 16px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+p {
+    color: var(--bg-dark-blue);
+}
+
+.icone {
+    color: var(--bg-dark-blue);
+}
